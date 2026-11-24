@@ -1,6 +1,6 @@
 ---
 titel: Treden en tegenprestatie
-h1: Treden en tegenprestatie
+h1: Kies de trede die bij je bedrijf past
 titeltag: Treden en tegenprestatie voor Sponsors · Mondéall
 beschrijving: Vier treden voor Sponsors: Vriend € 50, Sponsor € 175, Hoofdsponsor € 750 en Maatwerk vanaf € 2.000 per jaar, exclusief btw. Wat krijg je per trede?
 status: klaar
@@ -30,16 +30,20 @@ Je kiest per gemeente een trede. De bedragen gelden per jaar en zijn exclusief b
 
 **Maatwerk.** Meerjarige afspraken op maat, binnen dezelfde kaders: geen invloed op Initiatieven, geen exclusiviteit en geen keurmerk. Neem contact met ons op.
 
-# Wat voor elke trede geldt
+# Wat sponsoren wel en niet is
 
-- Je betaalt per gemeente en per jaar. Wil je in meer dan één gemeente zichtbaar zijn, dan kies je per gemeente een trede met een eigen bedrag.
-- We sturen één factuur voor het hele jaar, vooraf. Je betaalt binnen veertien dagen. Bij de trede Vriend kan het ook per automatische incasso.
-- Je vermelding, sticker en badge volgen nadat we je betaling hebben ontvangen.
-- Het contract loopt een jaar en verlengt zich stilzwijgend met een jaar. Je zegt schriftelijk op tot twee maanden vóór het einde van het contractjaar. Tussentijds opzeggen kan niet.
-- Bedragen kunnen jaarlijks veranderen. Een wijziging geldt niet in een lopend contractjaar. We kondigen haar uiterlijk drie maanden vóór het einde van dat jaar aan.
-- Je kunt je kern of sector eenmaal per contractjaar wijzigen.
-- Alle bedragen zijn exclusief btw. Wat sponsoring fiscaal voor jouw onderneming betekent, bespreek je met je eigen adviseur.
+Sponsoren is het kostendeel van de ondernemer. De bedragen zijn geen gift. Een hogere trede geeft je geen invloed op Initiatieven.
 
-{{knop: /sponsoren/aanmelden | Meld je aan voor de startgroep}}
+# Voorwaarden
+
+Mondéall is in opbouw en Stichting Mondéall is in oprichting. Er worden nu nog geen overeenkomsten gesloten en niemand betaalt iets. De voorwaarden, zoals looptijd, facturering en opzeggen, volgen zodra de sponsorovereenkomst is getoetst en klaar is voor Stichting Mondéall.
+
+Alle bedragen zijn exclusief btw. Wat sponsoring fiscaal voor jouw onderneming betekent, bespreek je met je eigen adviseur.
+
+# Wat je nu doet
+
+Laat je gegevens achter. Dan nemen we contact op zodra we kunnen starten. Meedoen verplicht je tot niets.
+
+{{knop: /sponsoren/aanmelden | Laat het ons weten}}
 
 <!-- Fase L: knop Word Sponsor -->

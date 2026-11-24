@@ -53,7 +53,7 @@
   if (start) start.addEventListener('submit', function (e) {
     e.preventDefault();
     var v = function (id) { return document.getElementById(id).value.trim(); };
-    mail('Aanmelding Startgroep Sponsors', [
+    mail('Interesse in sponsoren', [
       'Onderneming: ' + v('f-org'), 'Naam: ' + v('f-naam'), 'E-mailadres: ' + v('f-mail'),
       'Gemeente: ' + v('f-gem'), 'Kern: ' + v('f-kern'),
     ]);

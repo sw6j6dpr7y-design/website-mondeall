@@ -1,12 +1,12 @@
 ---
 titel: Aanmelden als Sponsor
-h1: Meld je aan voor de startgroep
-titeltag: Meld je aan voor de startgroep · Mondéall
-beschrijving: Meld je aan als Sponsor voor de startgroep van jouw gemeente. Geen overeenkomst en geen betaling. We nemen contact op zodra de stichting bestaat.
+h1: Laat weten dat je erbij wilt zijn
+titeltag: Interesse in sponsoren · Mondéall
+beschrijving: Laat weten dat je Sponsor wilt worden in jouw gemeente. Geen overeenkomst en geen betaling. We nemen contact op zodra het kan.
 status: klaar
 ---
 
-Laat weten dat je interesse hebt. Dit is geen overeenkomst en je betaalt niets. Zodra Stichting Mondéall is opgericht, nemen we contact met je op.
+Mondéall is in opbouw en Stichting Mondéall is in oprichting. Sponsoren kan nog niet: er worden nu nog geen overeenkomsten gesloten en niemand betaalt iets. Laat weten dat je erbij wilt zijn, dan nemen we contact op zodra het kan. Meedoen verplicht je tot niets.
 
 {{formulier: sponsor}}
 

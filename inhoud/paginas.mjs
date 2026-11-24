@@ -76,7 +76,7 @@ export const paginas = [
   { url: '/over/stelsel', titel: 'Het stelsel', beschrijving: 'Welke organisaties horen bij het stelsel rond Mondéall, en wat elk doet.', stukken: ['stelsel'], fase: 'L' },
 
   { url: '/sponsoren', titel: 'Word Sponsor', beschrijving: 'Als Sponsor draag je de kosten van Mondéall in jouw gemeente. Zo komt elke euro die een inwoner deelt helemaal aan.', stukken: ['sponsor-algemeen'], scripts: ['sponsoren'], fase: 'I' },
-  { url: '/sponsoren/lochem', titel: 'Word Sponsor in Lochem', beschrijving: 'Maak geld delen in Lochem gratis. Bekijk de tredes en meld je aan voor de Startgroep van Sponsors.', stukken: ['sponsor-lochem'], scripts: ['sponsoren'], fase: 'I' },
+  { url: '/sponsoren/lochem', titel: 'Word Sponsor in Lochem', beschrijving: 'Maak geld delen in Lochem gratis. Bekijk de treden en laat weten dat je erbij wilt zijn.', stukken: ['sponsor-lochem'], scripts: ['sponsoren'], fase: 'I' },
 
   { url: '/partners', titel: 'Partners', beschrijving: 'Voor gemeenten, fondsen en andere organisaties die lokaal delen mogelijk willen maken.', stukken: ['partners'], fase: 'I' },
 
